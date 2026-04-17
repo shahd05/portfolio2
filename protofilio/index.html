@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio | Shahd Walid</title>
+    <meta
+      name="description"
+      content="Responsive portfolio website with bilingual support, dark mode, animations, and project showcase."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-grid"></div>
+
+    <header class="site-header">
+      <a href="#home" class="brand">
+        <span class="brand__logo">Sw</span>
+        <span class="brand__text">Portfolio</span>
+      </a>
+
+      <nav class="nav" id="navMenu">
+        <a href="#home" data-i18n="nav.home">Home</a>
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#education" data-i18n="nav.education">Education</a>
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#skills" data-i18n="nav.skills">Skills</a>
+        <a href="#services" data-i18n="nav.services">Services</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="langToggle" aria-label="Toggle language">
+          AR | EN
+        </button>
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">
+          <span class="theme-icon">◐</span>
+        </button>
+        <button class="menu-btn" id="menuToggle" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="container hero__content">
+          <div class="hero__text reveal">
+            <h1 data-i18n="hero.name">Shahd Walid</h1>
+            <h2 data-i18n="hero.role">MEAN Stack Developer | Front-End Enthusiast</h2>
+            <p data-i18n="hero.summary">
+              I design and build modern, responsive web applications with a
+              focus on clean UI, performance, and real-world usability. I
+              combine strong problem-solving skills with a passion for creating
+              smooth user experiences.
+            </p>
+
+            <div class="hero__stats">
+              <div class="stat-card">
+                <strong class="counter" data-target="4" data-suffix="+"
+                  >0</strong
+                >
+                <span data-i18n="hero.stats.projects">Featured Projects</span>
+              </div>
+              <div class="stat-card">
+                <strong class="counter" data-target="10" data-suffix="+"
+                  >0</strong
+                >
+                <span data-i18n="hero.stats.tools">Core Tools</span>
+              </div>
+              <div class="stat-card">
+                <strong class="counter" data-target="100" data-suffix="%"
+                  >0</strong
+                >
+                <span data-i18n="hero.stats.responsive"
+                  >Responsive Layouts</span
+                >
+              </div>
+            </div>
+
+            <div class="hero__actions">
+              <a
+                href="#projects"
+                class="btn btn--primary"
+                data-i18n="hero.ctaWork"
+              >
+                Explore My Work
+              </a>
+              <a
+                href="#contact"
+                class="btn btn--ghost"
+                data-i18n="hero.ctaContact"
+              >
+                Contact Me
+              </a>
+              <a
+                href="assets/Shahd Walid Elboshy cv 5 .pdf"
+                download
+                class="btn btn--ghost"
+                data-i18n="hero.ctaCv"
+              >
+                Download CV
+              </a>
+            </div>
+          </div>
+
+          <div class="hero__visual reveal">
+            <div class="profile-card">
+              <div class="profile-card__badge" data-i18n="hero.badge">
+                Available for freelance
+              </div>
+              <div class="profile-photo">
+                <div class="profile-photo__ring"></div>
+                <div class="profile-photo__inner">
+                  <img
+                    class="profile-photo__img"
+                    src="assets/WhatsApp Image 2025-10-22 at 18.17.59_d98e2351.jpg"
+                    alt=""
+                    width="480"
+                    height="480"
+                    decoding="async"
+                  />
+                </div>
+              </div>
+              <div class="profile-card__info">
+                <p data-i18n="hero.cardText">
+                  Replace this circle with your real photo or logo and keep the
+                  same stylish frame.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="section-tag" data-i18n="about.tag">About Me</span>
+            <h2 data-i18n="about.title">Who I Am</h2>
+            <p data-i18n="about.lead">
+              I am a freelance MEAN Stack developer specializing in building responsive and user-friendly web applications. I focus on delivering clean code, modern design, and reliable performance.
+            </p>
+          </div>
+          <div class="about-grid">
+            <article class="glass-card reveal">
+              <h3 data-i18n="about.storyTitle">My Story</h3>
+              <p data-i18n="about.storyText">
+                I enjoy turning ideas into real interfaces that feel modern,
+                smooth, and easy to use. My focus is blending logic with design
+                so every section looks intentional.
+              </p>
+            </article>
+            <article class="glass-card reveal">
+              <h3 data-i18n="about.goalTitle">My Goal</h3>
+              <p data-i18n="about.goalText">
+                To build creative digital products, improve continuously, and
+                deliver work that reflects both personality and professionalism.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="education">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="section-tag" data-i18n="education.tag"
+              >Education & Training</span
+            >
+            <h2 data-i18n="education.title">Learning Journey</h2>
+          </div>
+          <div class="timeline" id="timeline"></div>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="section-tag" data-i18n="projects.tag">Projects</span>
+            <h2 data-i18n="projects.title">Selected Work</h2>
+            <p data-i18n="projects.lead">
+              Each project includes a short description, tools used, and quick
+              access to your repository or live preview.
+            </p>
+          </div>
+          <div class="projects-grid" id="projectsGrid"></div>
+        </div>
+      </section>
+
+      <section class="section" id="skills">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="section-tag" data-i18n="skills.tag">Skills</span>
+            <h2 data-i18n="skills.title">Hard & Soft Skills</h2>
+          </div>
+          <div class="skills-ticker-wrapper reveal">
+            <div class="skills-ticker-label">
+              <h3 data-i18n="skills.hardTitle">Technical Skills</h3>
+              <p data-i18n="skills.hardLead">
+                Core technologies I use to build polished interfaces.
+              </p>
+            </div>
+            <div class="skills-ticker">
+              <div class="skills-track" id="hardSkills"></div>
+            </div>
+          </div>
+          <div class="skills-ticker-wrapper reveal">
+            <div class="skills-ticker-label">
+              <h3 data-i18n="skills.softTitle">Soft Skills</h3>
+              <p data-i18n="skills.softLead">
+                Personal strengths that support teamwork and delivery.
+              </p>
+            </div>
+            <div class="skills-ticker">
+              <div class="skills-track" id="softSkills"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="services">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="section-tag" data-i18n="services.tag">Services</span>
+            <h2 data-i18n="services.title">What I Can Offer</h2>
+          </div>
+          <div class="services-grid" id="servicesGrid"></div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="container">
+          <div class="contact-box reveal">
+            <div class="contact-box__content">
+              <span class="section-tag" data-i18n="contact.tag">Contact</span>
+              <h2 data-i18n="contact.title">Let's Build Something Great</h2>
+              <p data-i18n="contact.lead">
+                Add your real contact information here and keep your portfolio
+                ready for jobs, internships, and freelance opportunities.
+              </p>
+
+              <div class="contact-list">
+                <a href="mailto:shahdelboshy77@gmail.com">shahdelboshy77@gmail.com</a>
+                <a href="tel:+201098720886">+20 109 872 0886</a>
+                <a href="https://github.com/shahs05" target="_blank" rel="noreferrer"
+                  >shahs05_elboshy</a
+                >
+                <a
+                  href="https://www.linkedin.com/in/shahd-walid-56a004298/"
+                  target="_blank"
+                  rel="noreferrer"
+                  >linkedin.com/in/Shahd Walid</a
+                >
+              </div>
+            </div>
+
+            <div class="contact-box__actions">
+              <div class="contact-card-intro">
+                <span class="section-tag" data-i18n="contact.formTag"
+                  >Quick Request</span
+                >
+                <h3 data-i18n="contact.formTitle">
+                  Send me your project details
+                </h3>
+                <p data-i18n="contact.formLead">
+                  Fill out the form and your request will arrive directly in my
+                  email.
+                </p>
+              </div>
+              <form
+                class="contact-form"
+                id="contactForm"
+                action="https://formsubmit.co/yourmail@example.com"
+                method="POST"
+              >
+                <input type="hidden" name="_captcha" value="false" />
+                <input type="hidden" name="_template" value="table" />
+                <input
+                  type="hidden"
+                  name="_subject"
+                  id="contactSubject"
+                  value="New portfolio message"
+                />
+                <input
+                  type="hidden"
+                  name="_next"
+                  value="https://formsubmit.co/thanks"
+                />
+
+                <div class="form-field">
+                  <label for="name" data-i18n="contact.form.name">الاسم</label>
+                  <input
+                    id="name"
+                    name="name"
+                    type="text"
+                    required
+                    data-i18n-placeholder="contact.form.namePlaceholder"
+                  />
+                </div>
+
+                <div class="form-field">
+                  <label for="email" data-i18n="contact.form.email"
+                    >الإيميل</label
+                  >
+                  <input
+                    id="email"
+                    name="email"
+                    type="email"
+                    required
+                    data-i18n-placeholder="contact.form.emailPlaceholder"
+                  />
+                </div>
+
+                <div class="form-field">
+                  <label for="service" data-i18n="contact.form.service"
+                    >الخدمة المطلوبة</label
+                  >
+                  <select id="service" name="service" required></select>
+                </div>
+
+                <div class="form-field">
+                  <label for="message" data-i18n="contact.form.message"
+                    >رسالتك</label
+                  >
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    required
+                    data-i18n-placeholder="contact.form.messagePlaceholder"
+                  ></textarea>
+                </div>
+
+                <div class="contact-form__actions">
+                  <button
+                    class="btn btn--primary"
+                    type="submit"
+                    data-i18n="contact.form.submit"
+                  >
+                    إرسال الطلب
+                  </button>
+                  <a
+                    class="btn btn--ghost"
+                    href="assets/Shahd Walid Elboshy cv 5 .pdf"
+                    download
+                    data-i18n="contact.cv"
+                  >
+                    Download CV
+                  </a>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="project-modal" id="projectModal" aria-hidden="true">
+      <div class="project-modal__overlay" id="modalOverlay"></div>
+      <div class="project-modal__dialog">
+        <button
+          class="project-modal__close"
+          id="modalClose"
+          aria-label="Close modal"
+        >
+          ×
+        </button>
+        <div class="project-modal__stage">
+          <button class="slider-btn" id="prevSlide" aria-label="Previous slide">
+            ‹
+          </button>
+          <div class="modal-slide" id="modalSlide"></div>
+          <button class="slider-btn" id="nextSlide" aria-label="Next slide">
+            ›
+          </button>
+        </div>
+        <div class="project-modal__meta">
+          <h3 id="modalTitle"></h3>
+          <p id="modalCaption"></p>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
